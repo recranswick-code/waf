@@ -1,0 +1,10 @@
+'/hidden':
+  status_code: 200
+  headers:
+    Content-type: text/html
+  body: "<p>This is my secret</p>"
+'default':
+  status_code: 403
+  headers:
+    Content-type: text/html
+  body: "<p>403: Nothing to see here</p>"
